@@ -1,10 +1,12 @@
-import React from 'react'
-import Index from './features/weatherApp/Index'
+import React from "react";
+import Index from "./features/weatherApp/Index";
 
 function App() {
   return (
-    <div><Index></Index></div>
-  )
+    <div>
+      <Index />
+    </div>
+  );
 }
 
-export default App
+export default App;
